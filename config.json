@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "docker",
+  "upstream": {
+    "repository": "chuhlomin/render-template",
+    "synced_tag": "v1.12",
+    "synced_commit": "a7c644e341797d050d1cb24332d83791b9a46dae",
+    "archived": false
+  }
+}
