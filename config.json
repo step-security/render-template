@@ -5,8 +5,8 @@
   "action_type": "docker",
   "upstream": {
     "repository": "chuhlomin/render-template",
-    "synced_tag": "v1.12",
-    "synced_commit": "a7c644e341797d050d1cb24332d83791b9a46dae",
+    "synced_tag": "v1.13",
+    "synced_commit": "c7bbd9cfdcdfe6ad595c5185286862c6f22567b4",
     "archived": false
   }
 }
