@@ -22,13 +22,22 @@ func TestBinaryActionDownload(t *testing.T) {
 	}
 	var action struct {
 		Runs struct {
-			Steps []struct{ Run string }
+			Steps []struct{ Name, Run string }
 		}
 	}
 	if err := yaml.Unmarshal(data, &action); err != nil {
 		t.Fatal(err)
 	}
-	script := strings.NewReplacer("${{ runner.os }}", "Linux", "${{ runner.arch }}", "X64").Replace(action.Runs.Steps[0].Run)
+	var download string
+	for _, step := range action.Runs.Steps {
+		if step.Name == "Download binary" {
+			download = step.Run
+		}
+	}
+	if download == "" {
+		t.Fatal("Download binary step not found")
+	}
+	script := strings.NewReplacer("${{ runner.os }}", "Linux", "${{ runner.arch }}", "X64").Replace(download)
 	const sha = "a7c644e341797d050d1cb24332d83791b9a46dae"
 	tests := []struct {
 		name, ref, scenario, want string
