@@ -9,7 +9,7 @@ GitHub Action to render file based on template and passed variables.
 This action is available in two versions:
 
 - **Docker** (`step-security/render-template@v1`) — default, works on `ubuntu-latest` and other Linux runners with Docker support
-- **Binary** (`chuhlomin/render-template/binary@v1`) — works on all runners, including macOS, Windows, and `ubuntu-slim`
+- **Binary** (`step-security/render-template/binary@v1`) — works on all runners, including macOS, Windows, and `ubuntu-slim`
 
 ## Inputs
 
