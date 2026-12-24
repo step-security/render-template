@@ -60,7 +60,7 @@ set -eu
 echo "$*" >> "$CALL_LOG"
 case "$1 $2" in
   "api --paginate")
-    [ "$3" = "repos/chuhlomin/render-template/tags?per_page=100" ]
+    [ "$3" = "repos/step-security/render-template/tags?per_page=100" ]
     [ "$4" = "--jq" ]
     [ "$5" = '.[] | select(.commit.sha == "a7c644e341797d050d1cb24332d83791b9a46dae") | .name' ]
     case "$SCENARIO" in
@@ -87,7 +87,7 @@ esac
 			outputPath := filepath.Join(dir, "github-env")
 			cmd := exec.Command(bash, "--noprofile", "--norc", "-e", "-o", "pipefail", "-c", script)
 			cmd.Env = append(os.Environ(), "PATH="+dir+string(os.PathListSeparator)+os.Getenv("PATH"),
-				"ACTION_REPO=chuhlomin/render-template", "ACTION_REF="+tt.ref,
+				"ACTION_REPO=step-security/render-template", "ACTION_REF="+tt.ref,
 				"RUNNER_TEMP="+dir, "GITHUB_ENV="+outputPath, "SCENARIO="+tt.scenario, "CALL_LOG="+logPath)
 			output, err := cmd.CombinedOutput()
 			if (err != nil) != tt.wantError || !strings.Contains(string(output), tt.want) {
