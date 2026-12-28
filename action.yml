@@ -34,5 +34,5 @@ outputs:
 
 runs:
   using: 'docker'
-  image: 'docker://ghcr.io/step-security/render-template:v1.12.0@sha256:4504d7c7a8ce71dc568def6b70b8b33a877fc7c93fc4f5dd3688bd5cb0e95ef7' #v1.12.0
+  image: 'docker://ghcr.io/step-security/render-template:v1.13.0@sha256:8c86c295ad1df2d2fc184b12a89fc2cef094a0c3b2b3e2e362504a2304a092f5' #v1.13.0
   
